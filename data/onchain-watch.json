@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-26",
+    "generated_at": "2026-12-26T05:41:05+00:00Z",
+    "scanned": 15,
+    "flagged": [],
+    "findings": []
+  },
+  {
     "date": "2026-12-25",
     "generated_at": "2026-12-25T21:16:09+00:00Z",
     "scanned": 15,
@@ -198,13 +205,6 @@
   {
     "date": "2026-11-27",
     "generated_at": "2026-11-27T23:59:38+00:00Z",
-    "scanned": 15,
-    "flagged": [],
-    "findings": []
-  },
-  {
-    "date": "2026-11-26",
-    "generated_at": "2026-11-26T13:47:29+00:00Z",
     "scanned": 15,
     "flagged": [],
     "findings": []
